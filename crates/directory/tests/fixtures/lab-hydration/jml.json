@@ -8,11 +8,13 @@
    "from_dn": "CN=B1-34688,OU=Separatists,OU=People,DC=galaxy,DC=test",
    "from_groups": [
     "DG_All_Separatists",
-    "GG_Role_Separatists_Member"
+    "GG_Role_Separatists_Member",
+    "SG_Team_Separatists"
    ],
    "to_groups": [
     "DG_All_OuterRim",
-    "GG_Role_OuterRim_Member"
+    "GG_Role_OuterRim_Member",
+    "SG_Team_OuterRim"
    ]
   },
   {
@@ -27,11 +29,13 @@
    "from_dn": "CN=B1-57215,OU=Separatists,OU=People,DC=galaxy,DC=test",
    "from_groups": [
     "DG_All_Separatists",
-    "GG_Role_Separatists_Member"
+    "GG_Role_Separatists_Member",
+    "SG_Team_Separatists"
    ],
    "to_groups": [
     "DG_All_Republic",
-    "GG_Role_Republic_Member"
+    "GG_Role_Republic_Member",
+    "SG_Team_Republic"
    ]
   },
   {
@@ -42,7 +46,8 @@
    "mode": "shared",
    "groups": [
     "DG_All_Separatists",
-    "GG_Role_Separatists_Member"
+    "GG_Role_Separatists_Member",
+    "SG_Team_Separatists"
    ],
    "delegate": "shill"
   },
@@ -53,11 +58,13 @@
    "from_dn": "CN=CT-21442,OU=Republic,OU=People,DC=galaxy,DC=test",
    "from_groups": [
     "DG_All_Republic",
-    "GG_Role_Republic_Member"
+    "GG_Role_Republic_Member",
+    "SG_Team_Republic"
    ],
    "to_groups": [
     "DG_All_Empire",
-    "GG_Role_Empire_Member"
+    "GG_Role_Empire_Member",
+    "SG_Team_Empire"
    ]
   },
   {
@@ -73,7 +80,8 @@
    "mode": "deprovision",
    "groups": [
     "DG_All_Republic",
-    "GG_Role_Republic_Member"
+    "GG_Role_Republic_Member",
+    "SG_Team_Republic"
    ]
   },
   {
@@ -83,11 +91,13 @@
    "from_dn": "CN=CT-98937,OU=Republic,OU=People,DC=galaxy,DC=test",
    "from_groups": [
     "DG_All_Republic",
-    "GG_Role_Republic_Member"
+    "GG_Role_Republic_Member",
+    "SG_Team_Republic"
    ],
    "to_groups": [
     "DG_All_Separatists",
-    "GG_Role_Separatists_Member"
+    "GG_Role_Separatists_Member",
+    "SG_Team_Separatists"
    ]
   },
   {
@@ -98,7 +108,8 @@
    "mode": "shared",
    "groups": [
     "DG_All_Empire",
-    "GG_Role_Empire_Member"
+    "GG_Role_Empire_Member",
+    "SG_Team_Empire"
    ],
    "delegate": "askywalker"
   },
@@ -110,7 +121,8 @@
    "mode": "shared",
    "groups": [
     "DG_All_Republic",
-    "GG_Role_Republic_Member"
+    "GG_Role_Republic_Member",
+    "SG_Team_Republic"
    ],
    "delegate": "twe"
   },
@@ -121,11 +133,13 @@
    "from_dn": "CN=Finis Valorum,OU=Republic,OU=People,DC=galaxy,DC=test",
    "from_groups": [
     "DG_All_Republic",
-    "GG_Role_Republic_Member"
+    "GG_Role_Republic_Member",
+    "SG_Team_Republic"
    ],
    "to_groups": [
     "DG_All_RebelAlliance",
-    "GG_Role_RebelAlliance_Member"
+    "GG_Role_RebelAlliance_Member",
+    "SG_Team_RebelAlliance"
    ]
   },
   {
@@ -135,11 +149,13 @@
    "from_dn": "CN=FN-4692,OU=Resistance,OU=People,DC=galaxy,DC=test",
    "from_groups": [
     "DG_All_Resistance",
-    "GG_Role_Resistance_Member"
+    "GG_Role_Resistance_Member",
+    "SG_Team_Resistance"
    ],
    "to_groups": [
     "DG_All_Republic",
-    "GG_Role_Republic_Member"
+    "GG_Role_Republic_Member",
+    "SG_Team_Republic"
    ]
   },
   {
@@ -155,7 +171,8 @@
    "mode": "deprovision",
    "groups": [
     "DG_All_Resistance",
-    "GG_Role_Resistance_Member"
+    "GG_Role_Resistance_Member",
+    "SG_Team_Resistance"
    ]
   },
   {
@@ -165,11 +182,13 @@
    "from_dn": "CN=FN-72913,OU=Resistance,OU=People,DC=galaxy,DC=test",
    "from_groups": [
     "DG_All_Resistance",
-    "GG_Role_Resistance_Member"
+    "GG_Role_Resistance_Member",
+    "SG_Team_Resistance"
    ],
    "to_groups": [
     "DG_All_Empire",
-    "GG_Role_Empire_Member"
+    "GG_Role_Empire_Member",
+    "SG_Team_Empire"
    ]
   },
   {
@@ -179,11 +198,13 @@
    "from_dn": "CN=Kit Fisto,OU=Jedi Order,OU=People,DC=galaxy,DC=test",
    "from_groups": [
     "DG_All_JediOrder",
-    "GG_Role_JediOrder_Member"
+    "GG_Role_JediOrder_Member",
+    "SG_Team_JediOrder"
    ],
    "to_groups": [
     "DG_All_Separatists",
-    "GG_Role_Separatists_Member"
+    "GG_Role_Separatists_Member",
+    "SG_Team_Separatists"
    ]
   },
   {
@@ -193,11 +214,13 @@
    "from_dn": "CN=Lando Calrissian,OU=Empire,OU=People,DC=galaxy,DC=test",
    "from_groups": [
     "DG_All_Empire",
-    "GG_Role_Empire_Member"
+    "GG_Role_Empire_Member",
+    "SG_Team_Empire"
    ],
    "to_groups": [
     "DG_All_RebelAlliance",
-    "GG_Role_RebelAlliance_Member"
+    "GG_Role_RebelAlliance_Member",
+    "SG_Team_RebelAlliance"
    ]
   },
   {
@@ -207,11 +230,13 @@
    "from_dn": "CN=Luminara Unduli,OU=Jedi Order,OU=People,DC=galaxy,DC=test",
    "from_groups": [
     "DG_All_JediOrder",
-    "GG_Role_JediOrder_Member"
+    "GG_Role_JediOrder_Member",
+    "SG_Team_JediOrder"
    ],
    "to_groups": [
     "DG_All_Republic",
-    "GG_Role_Republic_Member"
+    "GG_Role_Republic_Member",
+    "SG_Team_Republic"
    ]
   },
   {
@@ -222,7 +247,8 @@
    "mode": "deprovision",
    "groups": [
     "DG_All_JediOrder",
-    "GG_Role_JediOrder_Member"
+    "GG_Role_JediOrder_Member",
+    "SG_Team_JediOrder"
    ]
   },
   {
@@ -238,7 +264,8 @@
    "mode": "shared",
    "groups": [
     "DG_All_JediOrder",
-    "GG_Role_JediOrder_Member"
+    "GG_Role_JediOrder_Member",
+    "SG_Team_JediOrder"
    ],
    "delegate": "ki-adi-mundi"
   },
@@ -250,7 +277,8 @@
    "mode": "deprovision",
    "groups": [
     "DG_All_Empire",
-    "GG_Role_Empire_Member"
+    "GG_Role_Empire_Member",
+    "SG_Team_Empire"
    ]
   },
   {
@@ -261,7 +289,8 @@
    "mode": "shared",
    "groups": [
     "DG_All_JediOrder",
-    "GG_Role_JediOrder_Member"
+    "GG_Role_JediOrder_Member",
+    "SG_Team_JediOrder"
    ],
    "delegate": "ki-adi-mundi"
   },
@@ -273,7 +302,8 @@
    "mode": "deprovision",
    "groups": [
     "DG_All_Republic",
-    "GG_Role_Republic_Member"
+    "GG_Role_Republic_Member",
+    "SG_Team_Republic"
    ]
   },
   {
@@ -283,11 +313,13 @@
    "from_dn": "CN=Saesee Tiin,OU=Jedi Order,OU=People,DC=galaxy,DC=test",
    "from_groups": [
     "DG_All_JediOrder",
-    "GG_Role_JediOrder_Member"
+    "GG_Role_JediOrder_Member",
+    "SG_Team_JediOrder"
    ],
    "to_groups": [
     "DG_All_OuterRim",
-    "GG_Role_OuterRim_Member"
+    "GG_Role_OuterRim_Member",
+    "SG_Team_OuterRim"
    ]
   },
   {
@@ -298,7 +330,8 @@
    "mode": "shared",
    "groups": [
     "DG_All_Republic",
-    "GG_Role_Republic_Member"
+    "GG_Role_Republic_Member",
+    "SG_Team_Republic"
    ],
    "delegate": "twe"
   },
@@ -315,7 +348,8 @@
    "mode": "shared",
    "groups": [
     "DG_All_Empire",
-    "GG_Role_Empire_Member"
+    "GG_Role_Empire_Member",
+    "SG_Team_Empire"
    ],
    "delegate": "askywalker"
   },
@@ -327,7 +361,8 @@
    "mode": "shared",
    "groups": [
     "DG_All_Empire",
-    "GG_Role_Empire_Member"
+    "GG_Role_Empire_Member",
+    "SG_Team_Empire"
    ],
    "delegate": "askywalker"
   },
@@ -344,7 +379,8 @@
    "mode": "deprovision",
    "groups": [
     "DG_All_Empire",
-    "GG_Role_Empire_Member"
+    "GG_Role_Empire_Member",
+    "SG_Team_Empire"
    ]
   },
   {
@@ -360,7 +396,8 @@
    "mode": "deprovision",
    "groups": [
     "DG_All_Empire",
-    "GG_Role_Empire_Member"
+    "GG_Role_Empire_Member",
+    "SG_Team_Empire"
    ]
   },
   {
@@ -376,7 +413,8 @@
    "mode": "deprovision",
    "groups": [
     "DG_All_JediOrder",
-    "GG_Role_JediOrder_Member"
+    "GG_Role_JediOrder_Member",
+    "SG_Team_JediOrder"
    ]
   }
  ]

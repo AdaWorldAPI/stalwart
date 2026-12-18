@@ -9,12 +9,12 @@
  "tenant_placeholder": "2130ade1-a6cb-5e33-a6ca-d24030a6d250",
  "identities": "UUIDv5 placeholders; a real domain assigns objectGUID, Entra assigns the cloud id",
  "counts": {
-  "ous": 24,
+  "ous": 25,
   "users": 220,
-  "groups": 41,
+  "groups": 48,
   "synced_users": 201,
-  "synced_groups": 22,
-  "memberships": 447,
+  "synced_groups": 29,
+  "memberships": 632,
   "jml": {
    "joiners": 8,
    "movers": 11,
@@ -26,7 +26,8 @@
   "in": [
    "People/*",
    "Groups/Roles",
-   "Groups/Distribution"
+   "Groups/Distribution",
+   "Groups/Teams"
   ],
   "out": [
    "Admin/*",
@@ -65,11 +66,11 @@
   }
  ],
  "sha256": {
-  "Invoke-LabHydration.ps1": "3c8d32fabe894af4efa141cfe68b1e93d4ef21c2d40c29d8874d750759d65d77",
-  "graph-groups.json": "c140c9962e60bd9f98ab81297cd449b90c045fd682c8fbe67060f68910e36b57",
-  "graph-members.json": "1443d74cf7147def8efbd1538cf0bfd59f0c48a49ddea4aef8415e9577b030f4",
+  "Invoke-LabHydration.ps1": "98998bbef9cbbba1e087e7ccb0b94735831522ca48d7ee33dfa815a3dc26a803",
+  "graph-groups.json": "cd4ada7d1e9ecfb3b2640574dcd2f2eb5280748b7bb72c19c5be566504efdb35",
+  "graph-members.json": "dba2a2bb3fa6184c15845c926859517d18e3ccf6b7aa5ac2c316d258c37724e9",
   "graph-users.json": "1f0cb419bf8cbb92720a65f1f79e3ae44546957129cd9e42beeff35fba2fe3a5",
-  "jml.json": "c6cde841759da40c4b63740acec04b9f3b74a1096ed7dee25084e453217a05cf",
-  "lab.ldif": "bfd8ac41f741e15cd9a761d48cbb0a419e35b935f45d7f9138063941b77ca9bc"
+  "jml.json": "b8b76ca48cc1e375ae32c930960f3badf61936b32bbebaf85497968c10255432",
+  "lab.ldif": "4a6419feb923cd7eb4cf73a9d597c31f2cb3ec4603e56869809ff1987bd9039b"
  }
 }
