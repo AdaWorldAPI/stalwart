@@ -1,7 +1,7 @@
 name: dir-sim
 
 # The `dir-sim` feature of the `directory` crate path-depends on AdaWorldAPI
-# siblings (lance-graph-dir-sim, ogar-dir-core, ogar-dir-sim, and ndarray
+# siblings (lance-graph-dir-sim, ogar-dir-core, ogar-dir-sim, ogar-ad, and ndarray
 # through lance-graph), so this job checks them out side by side at `main`,
 # the layout a developer's machine has. It is the only CI that builds the
 # feature: a sibling change that breaks the backend shows up here instead of
@@ -90,22 +90,29 @@ jobs:
           missing=0
           while read -r name; do
             [ -z "$name" ] && continue
-            if ! grep -Fxq "backend::dirsim::tests::$name: test" "$RUNNER_TEMP/tests.txt"; then
+            if ! grep -Fxq "backend::dirsim::$name: test" "$RUNNER_TEMP/tests.txt"; then
               echo "::error::missing pinning test: $name"
               missing=1
             fi
           done <<'LIST'
-          a_contested_address_is_refused_not_guessed
-          a_departed_user_gets_no_mailbox
-          a_disabled_shared_mailbox_gets_an_account
-          a_mail_label_on_another_user_claims_nothing
-          a_remote_mailbox_needs_its_cloud_mailbox
-          a_distribution_list_confers_no_group
-          a_distribution_list_expands_to_its_members
-          a_group_address_is_a_list_not_an_account
-          an_account_keeps_the_groups_its_sid_chain_reaches
-          an_enabled_account_without_a_mailbox_gets_no_mailbox
-          membership_in_a_security_group_is_not_send_as
-          without_the_cloud_ad_alone_decides
+          tests::a_contested_address_is_refused_not_guessed
+          tests::a_departed_user_gets_no_mailbox
+          tests::a_disabled_shared_mailbox_gets_an_account
+          tests::a_mail_label_on_another_user_claims_nothing
+          tests::a_remote_mailbox_needs_its_cloud_mailbox
+          tests::a_distribution_list_confers_no_group
+          tests::a_distribution_list_expands_to_its_members
+          tests::a_group_address_is_a_list_not_an_account
+          tests::an_account_keeps_the_groups_its_sid_chain_reaches
+          tests::an_enabled_account_without_a_mailbox_gets_no_mailbox
+          tests::membership_in_a_security_group_is_not_send_as
+          tests::without_the_cloud_ad_alone_decides
+          lab::every_person_has_its_own_mailbox
+          lab::accounts_without_a_mailbox_get_none
+          lab::a_converted_shared_mailbox_still_receives
+          lab::the_mail_lists_expand_to_their_people
+          lab::security_groups_have_no_address
+          lab::an_export_with_an_unresolved_member_is_refused
+          lab::a_malformed_export_is_refused
           LIST
           exit "$missing"

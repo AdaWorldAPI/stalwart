@@ -2138,6 +2138,7 @@ dependencies = [
  "mail-parser",
  "md5",
  "nohash-hasher",
+ "ogar-ad",
  "ogar-dir-core",
  "ogar-dir-sim",
  "pbkdf2",
@@ -5154,7 +5155,7 @@ dependencies = [
 [[package]]
 name = "ndarray"
 version = "0.17.2"
-source = "git+https://github.com/AdaWorldAPI/ndarray?branch=master#8afa92da446be073e83f186b0dfcc807ee5d1b8e"
+source = "git+https://github.com/AdaWorldAPI/ndarray?branch=master#de883b1bad3be20c86fd068e32bd4800e77719dc"
 dependencies = [
  "matrixmultiply",
  "num-complex",

@@ -1,0 +1,383 @@
+{
+ "schema_version": 1,
+ "events": [
+  {
+   "event": "mover",
+   "sAMAccountName": "b1-34688",
+   "dn": "CN=B1-34688,OU=Outer Rim,OU=People,DC=galaxy,DC=test",
+   "from_dn": "CN=B1-34688,OU=Separatists,OU=People,DC=galaxy,DC=test",
+   "from_groups": [
+    "DG_All_Separatists",
+    "GG_Role_Separatists_Member"
+   ],
+   "to_groups": [
+    "DG_All_OuterRim",
+    "GG_Role_OuterRim_Member"
+   ]
+  },
+  {
+   "event": "joiner",
+   "sAMAccountName": "b1-47458",
+   "dn": "CN=B1-47458,OU=Separatists,OU=People,DC=galaxy,DC=test"
+  },
+  {
+   "event": "mover",
+   "sAMAccountName": "b1-57215",
+   "dn": "CN=B1-57215,OU=Republic,OU=People,DC=galaxy,DC=test",
+   "from_dn": "CN=B1-57215,OU=Separatists,OU=People,DC=galaxy,DC=test",
+   "from_groups": [
+    "DG_All_Separatists",
+    "GG_Role_Separatists_Member"
+   ],
+   "to_groups": [
+    "DG_All_Republic",
+    "GG_Role_Republic_Member"
+   ]
+  },
+  {
+   "event": "leaver",
+   "sAMAccountName": "b1-71746",
+   "dn": "CN=B1-71746,OU=Leavers,OU=People,DC=galaxy,DC=test",
+   "from_dn": "CN=B1-71746,OU=Separatists,OU=People,DC=galaxy,DC=test",
+   "mode": "shared",
+   "groups": [
+    "DG_All_Separatists",
+    "GG_Role_Separatists_Member"
+   ],
+   "delegate": "shill"
+  },
+  {
+   "event": "mover",
+   "sAMAccountName": "ct-21442",
+   "dn": "CN=CT-21442,OU=Empire,OU=People,DC=galaxy,DC=test",
+   "from_dn": "CN=CT-21442,OU=Republic,OU=People,DC=galaxy,DC=test",
+   "from_groups": [
+    "DG_All_Republic",
+    "GG_Role_Republic_Member"
+   ],
+   "to_groups": [
+    "DG_All_Empire",
+    "GG_Role_Empire_Member"
+   ]
+  },
+  {
+   "event": "joiner",
+   "sAMAccountName": "ct-29569",
+   "dn": "CN=CT-29569,OU=Republic,OU=People,DC=galaxy,DC=test"
+  },
+  {
+   "event": "leaver",
+   "sAMAccountName": "ct-44646",
+   "dn": "CN=CT-44646,OU=Leavers,OU=People,DC=galaxy,DC=test",
+   "from_dn": "CN=CT-44646,OU=Republic,OU=People,DC=galaxy,DC=test",
+   "mode": "deprovision",
+   "groups": [
+    "DG_All_Republic",
+    "GG_Role_Republic_Member"
+   ]
+  },
+  {
+   "event": "mover",
+   "sAMAccountName": "ct-98937",
+   "dn": "CN=CT-98937,OU=Separatists,OU=People,DC=galaxy,DC=test",
+   "from_dn": "CN=CT-98937,OU=Republic,OU=People,DC=galaxy,DC=test",
+   "from_groups": [
+    "DG_All_Republic",
+    "GG_Role_Republic_Member"
+   ],
+   "to_groups": [
+    "DG_All_Separatists",
+    "GG_Role_Separatists_Member"
+   ]
+  },
+  {
+   "event": "leaver",
+   "sAMAccountName": "dmaul",
+   "dn": "CN=Darth Maul,OU=Leavers,OU=People,DC=galaxy,DC=test",
+   "from_dn": "CN=Darth Maul,OU=Empire,OU=People,DC=galaxy,DC=test",
+   "mode": "shared",
+   "groups": [
+    "DG_All_Empire",
+    "GG_Role_Empire_Member"
+   ],
+   "delegate": "askywalker"
+  },
+  {
+   "event": "leaver",
+   "sAMAccountName": "dorme",
+   "dn": "CN=Dormé,OU=Leavers,OU=People,DC=galaxy,DC=test",
+   "from_dn": "CN=Dormé,OU=Republic,OU=People,DC=galaxy,DC=test",
+   "mode": "shared",
+   "groups": [
+    "DG_All_Republic",
+    "GG_Role_Republic_Member"
+   ],
+   "delegate": "twe"
+  },
+  {
+   "event": "mover",
+   "sAMAccountName": "fvalorum",
+   "dn": "CN=Finis Valorum,OU=Rebel Alliance,OU=People,DC=galaxy,DC=test",
+   "from_dn": "CN=Finis Valorum,OU=Republic,OU=People,DC=galaxy,DC=test",
+   "from_groups": [
+    "DG_All_Republic",
+    "GG_Role_Republic_Member"
+   ],
+   "to_groups": [
+    "DG_All_RebelAlliance",
+    "GG_Role_RebelAlliance_Member"
+   ]
+  },
+  {
+   "event": "mover",
+   "sAMAccountName": "fn-4692",
+   "dn": "CN=FN-4692,OU=Republic,OU=People,DC=galaxy,DC=test",
+   "from_dn": "CN=FN-4692,OU=Resistance,OU=People,DC=galaxy,DC=test",
+   "from_groups": [
+    "DG_All_Resistance",
+    "GG_Role_Resistance_Member"
+   ],
+   "to_groups": [
+    "DG_All_Republic",
+    "GG_Role_Republic_Member"
+   ]
+  },
+  {
+   "event": "joiner",
+   "sAMAccountName": "fn-52403",
+   "dn": "CN=FN-52403,OU=Resistance,OU=People,DC=galaxy,DC=test"
+  },
+  {
+   "event": "leaver",
+   "sAMAccountName": "fn-54188",
+   "dn": "CN=FN-54188,OU=Leavers,OU=People,DC=galaxy,DC=test",
+   "from_dn": "CN=FN-54188,OU=Resistance,OU=People,DC=galaxy,DC=test",
+   "mode": "deprovision",
+   "groups": [
+    "DG_All_Resistance",
+    "GG_Role_Resistance_Member"
+   ]
+  },
+  {
+   "event": "mover",
+   "sAMAccountName": "fn-72913",
+   "dn": "CN=FN-72913,OU=Empire,OU=People,DC=galaxy,DC=test",
+   "from_dn": "CN=FN-72913,OU=Resistance,OU=People,DC=galaxy,DC=test",
+   "from_groups": [
+    "DG_All_Resistance",
+    "GG_Role_Resistance_Member"
+   ],
+   "to_groups": [
+    "DG_All_Empire",
+    "GG_Role_Empire_Member"
+   ]
+  },
+  {
+   "event": "mover",
+   "sAMAccountName": "kfisto",
+   "dn": "CN=Kit Fisto,OU=Separatists,OU=People,DC=galaxy,DC=test",
+   "from_dn": "CN=Kit Fisto,OU=Jedi Order,OU=People,DC=galaxy,DC=test",
+   "from_groups": [
+    "DG_All_JediOrder",
+    "GG_Role_JediOrder_Member"
+   ],
+   "to_groups": [
+    "DG_All_Separatists",
+    "GG_Role_Separatists_Member"
+   ]
+  },
+  {
+   "event": "mover",
+   "sAMAccountName": "lcalrissian",
+   "dn": "CN=Lando Calrissian,OU=Rebel Alliance,OU=People,DC=galaxy,DC=test",
+   "from_dn": "CN=Lando Calrissian,OU=Empire,OU=People,DC=galaxy,DC=test",
+   "from_groups": [
+    "DG_All_Empire",
+    "GG_Role_Empire_Member"
+   ],
+   "to_groups": [
+    "DG_All_RebelAlliance",
+    "GG_Role_RebelAlliance_Member"
+   ]
+  },
+  {
+   "event": "mover",
+   "sAMAccountName": "lunduli",
+   "dn": "CN=Luminara Unduli,OU=Republic,OU=People,DC=galaxy,DC=test",
+   "from_dn": "CN=Luminara Unduli,OU=Jedi Order,OU=People,DC=galaxy,DC=test",
+   "from_groups": [
+    "DG_All_JediOrder",
+    "GG_Role_JediOrder_Member"
+   ],
+   "to_groups": [
+    "DG_All_Republic",
+    "GG_Role_Republic_Member"
+   ]
+  },
+  {
+   "event": "leaver",
+   "sAMAccountName": "mwindu",
+   "dn": "CN=Mace Windu,OU=Leavers,OU=People,DC=galaxy,DC=test",
+   "from_dn": "CN=Mace Windu,OU=Jedi Order,OU=People,DC=galaxy,DC=test",
+   "mode": "deprovision",
+   "groups": [
+    "DG_All_JediOrder",
+    "GG_Role_JediOrder_Member"
+   ]
+  },
+  {
+   "event": "joiner",
+   "sAMAccountName": "mamedda",
+   "dn": "CN=Mas Amedda,OU=Empire,OU=People,DC=galaxy,DC=test"
+  },
+  {
+   "event": "leaver",
+   "sAMAccountName": "okenobi",
+   "dn": "CN=Obi-Wan Kenobi,OU=Leavers,OU=People,DC=galaxy,DC=test",
+   "from_dn": "CN=Obi-Wan Kenobi,OU=Jedi Order,OU=People,DC=galaxy,DC=test",
+   "mode": "shared",
+   "groups": [
+    "DG_All_JediOrder",
+    "GG_Role_JediOrder_Member"
+   ],
+   "delegate": "ki-adi-mundi"
+  },
+  {
+   "event": "leaver",
+   "sAMAccountName": "palpatine",
+   "dn": "CN=Palpatine,OU=Leavers,OU=People,DC=galaxy,DC=test",
+   "from_dn": "CN=Palpatine,OU=Empire,OU=People,DC=galaxy,DC=test",
+   "mode": "deprovision",
+   "groups": [
+    "DG_All_Empire",
+    "GG_Role_Empire_Member"
+   ]
+  },
+  {
+   "event": "leaver",
+   "sAMAccountName": "qjinn",
+   "dn": "CN=Qui-Gon Jinn,OU=Leavers,OU=People,DC=galaxy,DC=test",
+   "from_dn": "CN=Qui-Gon Jinn,OU=Jedi Order,OU=People,DC=galaxy,DC=test",
+   "mode": "shared",
+   "groups": [
+    "DG_All_JediOrder",
+    "GG_Role_JediOrder_Member"
+   ],
+   "delegate": "ki-adi-mundi"
+  },
+  {
+   "event": "leaver",
+   "sAMAccountName": "rolie",
+   "dn": "CN=Ric Olié,OU=Leavers,OU=People,DC=galaxy,DC=test",
+   "from_dn": "CN=Ric Olié,OU=Republic,OU=People,DC=galaxy,DC=test",
+   "mode": "deprovision",
+   "groups": [
+    "DG_All_Republic",
+    "GG_Role_Republic_Member"
+   ]
+  },
+  {
+   "event": "mover",
+   "sAMAccountName": "stiin",
+   "dn": "CN=Saesee Tiin,OU=Outer Rim,OU=People,DC=galaxy,DC=test",
+   "from_dn": "CN=Saesee Tiin,OU=Jedi Order,OU=People,DC=galaxy,DC=test",
+   "from_groups": [
+    "DG_All_JediOrder",
+    "GG_Role_JediOrder_Member"
+   ],
+   "to_groups": [
+    "DG_All_OuterRim",
+    "GG_Role_OuterRim_Member"
+   ]
+  },
+  {
+   "event": "leaver",
+   "sAMAccountName": "tarfful",
+   "dn": "CN=Tarfful,OU=Leavers,OU=People,DC=galaxy,DC=test",
+   "from_dn": "CN=Tarfful,OU=Republic,OU=People,DC=galaxy,DC=test",
+   "mode": "shared",
+   "groups": [
+    "DG_All_Republic",
+    "GG_Role_Republic_Member"
+   ],
+   "delegate": "twe"
+  },
+  {
+   "event": "joiner",
+   "sAMAccountName": "tk-1959",
+   "dn": "CN=TK-1959,OU=Empire,OU=People,DC=galaxy,DC=test"
+  },
+  {
+   "event": "leaver",
+   "sAMAccountName": "tk-31970",
+   "dn": "CN=TK-31970,OU=Leavers,OU=People,DC=galaxy,DC=test",
+   "from_dn": "CN=TK-31970,OU=Empire,OU=People,DC=galaxy,DC=test",
+   "mode": "shared",
+   "groups": [
+    "DG_All_Empire",
+    "GG_Role_Empire_Member"
+   ],
+   "delegate": "askywalker"
+  },
+  {
+   "event": "leaver",
+   "sAMAccountName": "tk-4938",
+   "dn": "CN=TK-4938,OU=Leavers,OU=People,DC=galaxy,DC=test",
+   "from_dn": "CN=TK-4938,OU=Empire,OU=People,DC=galaxy,DC=test",
+   "mode": "shared",
+   "groups": [
+    "DG_All_Empire",
+    "GG_Role_Empire_Member"
+   ],
+   "delegate": "askywalker"
+  },
+  {
+   "event": "joiner",
+   "sAMAccountName": "tk-50741",
+   "dn": "CN=TK-50741,OU=Empire,OU=People,DC=galaxy,DC=test"
+  },
+  {
+   "event": "leaver",
+   "sAMAccountName": "tk-63143",
+   "dn": "CN=TK-63143,OU=Leavers,OU=People,DC=galaxy,DC=test",
+   "from_dn": "CN=TK-63143,OU=Empire,OU=People,DC=galaxy,DC=test",
+   "mode": "deprovision",
+   "groups": [
+    "DG_All_Empire",
+    "GG_Role_Empire_Member"
+   ]
+  },
+  {
+   "event": "joiner",
+   "sAMAccountName": "tk-63173",
+   "dn": "CN=TK-63173,OU=Empire,OU=People,DC=galaxy,DC=test"
+  },
+  {
+   "event": "leaver",
+   "sAMAccountName": "tk-63985",
+   "dn": "CN=TK-63985,OU=Leavers,OU=People,DC=galaxy,DC=test",
+   "from_dn": "CN=TK-63985,OU=Empire,OU=People,DC=galaxy,DC=test",
+   "mode": "deprovision",
+   "groups": [
+    "DG_All_Empire",
+    "GG_Role_Empire_Member"
+   ]
+  },
+  {
+   "event": "joiner",
+   "sAMAccountName": "tk-74145",
+   "dn": "CN=TK-74145,OU=Empire,OU=People,DC=galaxy,DC=test"
+  },
+  {
+   "event": "leaver",
+   "sAMAccountName": "yoda",
+   "dn": "CN=Yoda,OU=Leavers,OU=People,DC=galaxy,DC=test",
+   "from_dn": "CN=Yoda,OU=Jedi Order,OU=People,DC=galaxy,DC=test",
+   "mode": "deprovision",
+   "groups": [
+    "DG_All_JediOrder",
+    "GG_Role_JediOrder_Member"
+   ]
+  }
+ ]
+}

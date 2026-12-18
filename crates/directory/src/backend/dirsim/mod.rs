@@ -63,14 +63,25 @@
 //!   the directory dropped is dropped from the account as well. A group
 //!   without a primary SMTP address cannot be named in Stalwart and is left
 //!   out.
+//!
+//! A directory is served from a [`VersionStore`] version ([`DirSimDirectory::new`])
+//! or hydrated straight from an Active Directory export
+//! ([`DirSimDirectory::from_ldif`]: `ldifde -f` / `ldapsearch` LDIF, read the
+//! way `lance-graph-dir-sim` observes AD). The LAB hydration population
+//! (powershell-rs `scripts/lab_hydrate.py`) is served that way in the tests
+//! of [`lab`].
 
 use crate::{Account, Credentials, List, Recipient};
+use lance_graph_dir_sim::observe::{ad_memberships, from_ad};
 use lance_graph_dir_sim::validate::address_owner;
 use lance_graph_dir_sim::{
     CloudMailboxes, GroupProperty, GroupWhere, VersionStore, View, receives_mail,
 };
-use ogar_dir_core::Guid128;
+use ogar_dir_core::{DirectoryScope, Guid128, OuDictionary, ValuePool};
 use ogar_dir_sim::{Attribute, VersionId, Violation};
+
+#[cfg(test)]
+mod lab;
 
 pub struct DirSimDirectory {
     store: VersionStore,
@@ -93,6 +104,45 @@ impl DirSimDirectory {
             version,
             cloud: None,
         })
+    }
+
+    /// Serve recipients from an Active Directory export of the domain whose
+    /// GUID is `domain`: users and groups with their `member` values,
+    /// observed as `lance-graph-dir-sim` observes AD (`observe::from_ad`, the
+    /// Exchange recipient attributes included) and stored as one version.
+    ///
+    /// Refused, never partly loaded: an entry `ogar-ad` cannot encode (no
+    /// 16-byte `objectGUID`, a malformed value), an object of another domain,
+    /// or a `member` value that names no entry of the export
+    /// (`observe::ad_memberships`), so a misconfigured export is caught at
+    /// startup rather than at the first recipient.
+    pub fn from_ldif(ldif: &str, domain: Guid128) -> Result<Self, String> {
+        let entries = ogar_ad::ldif::parse(ldif).map_err(|err| format!("LDIF: {err:?}"))?;
+        let mut dict = OuDictionary::new();
+        let mut pool = ValuePool::new();
+        let records = entries
+            .iter()
+            .map(|entry| {
+                ogar_ad::encode(entry, domain, &mut dict, &mut pool, 0)
+                    .map(|encoded| encoded.record)
+                    .map_err(|err| format!("{}: {err:?}", entry.dn))
+            })
+            .collect::<Result<Vec<_>, _>>()?;
+        let mut observation = from_ad(DirectoryScope(domain), &records, &pool)
+            .map_err(|err| format!("dir-sim observation: {err:?}"))?;
+        let members = ad_memberships(&entries);
+        if let Some((group, dn)) = members.unresolved.first() {
+            return Err(format!(
+                "{} member value(s) name no entry of the export, first {dn} in group {group}",
+                members.unresolved.len()
+            ));
+        }
+        observation.members.extend(members.pairs());
+        let mut store = VersionStore::new();
+        let version = store
+            .observe("ldif", 0, observation)
+            .map_err(|err| format!("dir-sim version: {err:?}"))?;
+        Self::new(store, version)
     }
 
     /// Decide remote mailboxes with the cloud observed: `cloud` comes from
