@@ -72,8 +72,9 @@ fn addresses_under(ou: &str) -> BTreeSet<String> {
 
 // Every person resolves to its own mailbox, at its primary address and at
 // its routing address (an alias of the same account). Its groups are the
-// addressed security groups whose SID it holds; the LAB's role, resource and
-// admin groups have no address, so Stalwart sees none of them.
+// addressed security groups whose SID it holds: exactly its department's team
+// (`SG_Team_<Dept>`, mail-enabled). The LAB's role, resource and admin groups
+// have no address, so Stalwart names none of them.
 #[tokio::test]
 async fn every_person_has_its_own_mailbox() {
     let dir = directory();
@@ -82,7 +83,8 @@ async fn every_person_has_its_own_mailbox() {
         .filter(|(_, _, rrt)| rrt.as_deref() == Some("1"))
         .collect();
     assert!(people.len() > 150, "{}", people.len());
-    for (_, sam, _) in people {
+    for (dn, sam, _) in people {
+        let dept = dn.split(",ou=").nth(1).unwrap().replace(' ', "");
         let primary = format!("{sam}@{DNS}");
         let Recipient::Account(acct) = dir.recipient(&primary).await.unwrap() else {
             panic!("{primary}: expected an account");
@@ -91,8 +93,8 @@ async fn every_person_has_its_own_mailbox() {
         assert!(acct.email_aliases.is_empty());
         assert_eq!(
             acct.groups,
-            Some(vec![]),
-            "{sam}: no addressed security group"
+            Some(vec![format!("team-{dept}@{DNS}")]),
+            "{sam}: its department's team, and no other group"
         );
         let routing = format!("{sam}@{ROUTING}");
         let Recipient::Account(via) = dir.recipient(&routing).await.unwrap() else {
@@ -227,4 +229,32 @@ fn an_export_with_an_unresolved_member_is_refused() {
 #[test]
 fn a_malformed_export_is_refused() {
     assert!(DirSimDirectory::from_ldif("this is not ldif", DOMAIN).is_err());
+}
+
+// A team is a mail-enabled security group: its address resolves as a list of
+// exactly that department's people (movers included, leavers not), and it is
+// the group those people's accounts carry.
+#[tokio::test]
+async fn a_team_address_is_its_departments_list() {
+    let dir = directory();
+    for dept in [
+        "empire",
+        "jedi order",
+        "outer rim",
+        "rebel alliance",
+        "republic",
+        "resistance",
+        "separatists",
+    ] {
+        let address = format!("team-{}@{DNS}", dept.replace(' ', ""));
+        let Recipient::List(l) = dir.recipient(&address).await.unwrap() else {
+            panic!("{address}: expected a list");
+        };
+        let members: BTreeSet<String> = l.members.into_iter().collect();
+        assert_eq!(
+            members,
+            addresses_under(&format!("ou={dept},ou=people")),
+            "{address}"
+        );
+    }
 }

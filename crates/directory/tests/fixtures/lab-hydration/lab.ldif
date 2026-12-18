@@ -106,6 +106,13 @@ objectClass: organizationalUnit
 objectGUID:: tTcE4aG94ler/YbQfXMAxA==
 ou: Separatists
 
+dn: OU=Teams,OU=Groups,DC=galaxy,DC=test
+changetype: add
+objectClass: top
+objectClass: organizationalUnit
+objectGUID:: Zz869TN3I1C1IhISCcBveA==
+ou: Teams
+
 dn: OU=Tier 0,OU=Admin,DC=galaxy,DC=test
 changetype: add
 objectClass: top
@@ -974,6 +981,282 @@ member: CN=C-3PO,OU=Service Accounts,DC=galaxy,DC=test
 member: CN=R5-D4,OU=Service Accounts,DC=galaxy,DC=test
 member: CN=BB8,OU=Service Accounts,DC=galaxy,DC=test
 
+dn: CN=SG_Team_Empire,OU=Teams,OU=Groups,DC=galaxy,DC=test
+changetype: add
+objectClass: top
+objectClass: group
+objectGUID:: CDXOOYtuTlm55KBEIgnnBg==
+cn: SG_Team_Empire
+sAMAccountName: SG_Team_Empire
+description: LAB SG_Team_Empire
+mail: team-empire@galaxy.test
+mailNickname: team-empire
+proxyAddresses: SMTP:team-empire@galaxy.test
+groupType: -2147483640
+member: CN=Anakin Skywalker,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=Wilhuff Tarkin,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=Han Solo,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=Jabba Desilijic Tiure,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=Wedge Antilles,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=Boba Fett,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=Bossk,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=Lobot,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=Ackbar,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=Mon Mothma,OU=Empire,OU=People,DC=galaxy,DC=test
+member:: Q049UGFkbcOpIEFtaWRhbGEsT1U9RW1waXJlLE9VPVBlb3BsZSxEQz1nYWxheHksREM9dGVzdA==
+member: CN=Jar Jar Binks,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=Darth Vader,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=Quarsh Panaka,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=Leia Organa,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=Mas Amedda,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=Dooku,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=Bail Prestor Organa,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=Sly Moore,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=Biggs Darklighter,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=CT-21442,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=TK-21606,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=TK-59673,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=TK-8304,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=TK-4354,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=TK-45464,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=TK-49465,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=TK-64538,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=TK-60400,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=TK-62388,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=TK-96864,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=TK-75907,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=TK-8105,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=TK-60216,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=TK-91147,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=TK-26098,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=TK-1959,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=TK-23897,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=TK-74145,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=TK-58871,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=TK-63173,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=TK-81818,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=TK-26055,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=TK-45383,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=TK-36271,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=TK-72365,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=TK-73438,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=TK-64376,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=TK-44751,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=TK-77761,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=TK-89832,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=FN-72913,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=TK-20314,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=TK-27912,OU=Empire,OU=People,DC=galaxy,DC=test
+member: CN=TK-50741,OU=Empire,OU=People,DC=galaxy,DC=test
+
+dn: CN=SG_Team_JediOrder,OU=Teams,OU=Groups,DC=galaxy,DC=test
+changetype: add
+objectClass: top
+objectClass: group
+objectGUID:: 8fWAzZWH2VagtYEVWgvLDw==
+cn: SG_Team_JediOrder
+sAMAccountName: SG_Team_JediOrder
+description: LAB SG_Team_JediOrder
+mail: team-jediorder@galaxy.test
+mailNickname: team-jediorder
+proxyAddresses: SMTP:team-jediorder@galaxy.test
+groupType: -2147483640
+member: CN=Luke Skywalker,OU=Jedi Order,OU=People,DC=galaxy,DC=test
+member: CN=Ayla Secura,OU=Jedi Order,OU=People,DC=galaxy,DC=test
+member: CN=Ki-Adi-Mundi,OU=Jedi Order,OU=People,DC=galaxy,DC=test
+member: CN=Eeth Koth,OU=Jedi Order,OU=People,DC=galaxy,DC=test
+member: CN=Adi Gallia,OU=Jedi Order,OU=People,DC=galaxy,DC=test
+member: CN=Yarael Poof,OU=Jedi Order,OU=People,DC=galaxy,DC=test
+member: CN=Plo Koon,OU=Jedi Order,OU=People,DC=galaxy,DC=test
+member: CN=Barriss Offee,OU=Jedi Order,OU=People,DC=galaxy,DC=test
+member: CN=Jocasta Nu,OU=Jedi Order,OU=People,DC=galaxy,DC=test
+member: CN=Shaak Ti,OU=Jedi Order,OU=People,DC=galaxy,DC=test
+member: CN=Rey,OU=Jedi Order,OU=People,DC=galaxy,DC=test
+
+dn: CN=SG_Team_OuterRim,OU=Teams,OU=Groups,DC=galaxy,DC=test
+changetype: add
+objectClass: top
+objectClass: group
+objectGUID:: 2/Hx0ue+3VeOAV4Q/Crfbw==
+cn: SG_Team_OuterRim
+sAMAccountName: SG_Team_OuterRim
+description: LAB SG_Team_OuterRim
+mail: team-outerrim@galaxy.test
+mailNickname: team-outerrim
+proxyAddresses: SMTP:team-outerrim@galaxy.test
+groupType: -2147483640
+member: CN=Greedo,OU=Outer Rim,OU=People,DC=galaxy,DC=test
+member: CN=Roos Tarpals,OU=Outer Rim,OU=People,DC=galaxy,DC=test
+member: CN=Rugor Nass,OU=Outer Rim,OU=People,DC=galaxy,DC=test
+member: CN=Watto,OU=Outer Rim,OU=People,DC=galaxy,DC=test
+member: CN=Sebulba,OU=Outer Rim,OU=People,DC=galaxy,DC=test
+member: CN=Shmi Skywalker,OU=Outer Rim,OU=People,DC=galaxy,DC=test
+member: CN=Bib Fortuna,OU=Outer Rim,OU=People,DC=galaxy,DC=test
+member: CN=Ratts Tyerell,OU=Outer Rim,OU=People,DC=galaxy,DC=test
+member: CN=Dud Bolt,OU=Outer Rim,OU=People,DC=galaxy,DC=test
+member: CN=Gasgano,OU=Outer Rim,OU=People,DC=galaxy,DC=test
+member: CN=Ben Quadinaros,OU=Outer Rim,OU=People,DC=galaxy,DC=test
+member: CN=Saesee Tiin,OU=Outer Rim,OU=People,DC=galaxy,DC=test
+member: CN=Owen Lars,OU=Outer Rim,OU=People,DC=galaxy,DC=test
+member: CN=Cliegg Lars,OU=Outer Rim,OU=People,DC=galaxy,DC=test
+member: CN=Beru Whitesun lars,OU=Outer Rim,OU=People,DC=galaxy,DC=test
+member: CN=Dexter Jettster,OU=Outer Rim,OU=People,DC=galaxy,DC=test
+member: CN=Captain Phasma,OU=Outer Rim,OU=People,DC=galaxy,DC=test
+member: CN=B1-34688,OU=Outer Rim,OU=People,DC=galaxy,DC=test
+
+dn: CN=SG_Team_RebelAlliance,OU=Teams,OU=Groups,DC=galaxy,DC=test
+changetype: add
+objectClass: top
+objectClass: group
+objectGUID:: 7cX1c6L7FV26B795NG5s2g==
+cn: SG_Team_RebelAlliance
+sAMAccountName: SG_Team_RebelAlliance
+description: LAB SG_Team_RebelAlliance
+mail: team-rebelalliance@galaxy.test
+mailNickname: team-rebelalliance
+proxyAddresses: SMTP:team-rebelalliance@galaxy.test
+groupType: -2147483640
+member: CN=Jek Tono Porkins,OU=Rebel Alliance,OU=People,DC=galaxy,DC=test
+member: CN=Lando Calrissian,OU=Rebel Alliance,OU=People,DC=galaxy,DC=test
+member: CN=Arvel Crynyd,OU=Rebel Alliance,OU=People,DC=galaxy,DC=test
+member: CN=Wicket Systri Warrick,OU=Rebel Alliance,OU=People,DC=galaxy,DC=test
+member: CN=Finis Valorum,OU=Rebel Alliance,OU=People,DC=galaxy,DC=test
+member: CN=Raymus Antilles,OU=Rebel Alliance,OU=People,DC=galaxy,DC=test
+
+dn: CN=SG_Team_Republic,OU=Teams,OU=Groups,DC=galaxy,DC=test
+changetype: add
+objectClass: top
+objectClass: group
+objectGUID:: MpyConV0FFad5C6QmUyfJw==
+cn: SG_Team_Republic
+sAMAccountName: SG_Team_Republic
+description: LAB SG_Team_Republic
+mail: team-republic@galaxy.test
+mailNickname: team-republic
+proxyAddresses: SMTP:team-republic@galaxy.test
+groupType: -2147483640
+member: CN=Gregar Typho,OU=Republic,OU=People,DC=galaxy,DC=test
+member:: Q049Q29yZMOpLE9VPVJlcHVibGljLE9VPVBlb3BsZSxEQz1nYWxheHksREM9dGVzdA==
+member: CN=Luminara Unduli,OU=Republic,OU=People,DC=galaxy,DC=test
+member: CN=Lama Su,OU=Republic,OU=People,DC=galaxy,DC=test
+member: CN=Taun We,OU=Republic,OU=People,DC=galaxy,DC=test
+member: CN=Tion Medon,OU=Republic,OU=People,DC=galaxy,DC=test
+member: CN=CT-95974,OU=Republic,OU=People,DC=galaxy,DC=test
+member: CN=CT-29569,OU=Republic,OU=People,DC=galaxy,DC=test
+member: CN=B1-57215,OU=Republic,OU=People,DC=galaxy,DC=test
+member: CN=CT-66122,OU=Republic,OU=People,DC=galaxy,DC=test
+member: CN=CT-30560,OU=Republic,OU=People,DC=galaxy,DC=test
+member: CN=CT-44325,OU=Republic,OU=People,DC=galaxy,DC=test
+member: CN=CT-69044,OU=Republic,OU=People,DC=galaxy,DC=test
+member: CN=CT-99671,OU=Republic,OU=People,DC=galaxy,DC=test
+member: CN=CT-42072,OU=Republic,OU=People,DC=galaxy,DC=test
+member: CN=CT-12762,OU=Republic,OU=People,DC=galaxy,DC=test
+member: CN=CT-94655,OU=Republic,OU=People,DC=galaxy,DC=test
+member: CN=CT-67081,OU=Republic,OU=People,DC=galaxy,DC=test
+member: CN=CT-1655,OU=Republic,OU=People,DC=galaxy,DC=test
+member: CN=CT-28673,OU=Republic,OU=People,DC=galaxy,DC=test
+member: CN=CT-58970,OU=Republic,OU=People,DC=galaxy,DC=test
+member: CN=CT-79438,OU=Republic,OU=People,DC=galaxy,DC=test
+member: CN=CT-79607,OU=Republic,OU=People,DC=galaxy,DC=test
+member: CN=CT-57192,OU=Republic,OU=People,DC=galaxy,DC=test
+member: CN=CT-38571,OU=Republic,OU=People,DC=galaxy,DC=test
+member: CN=CT-29859,OU=Republic,OU=People,DC=galaxy,DC=test
+member: CN=CT-85597,OU=Republic,OU=People,DC=galaxy,DC=test
+member: CN=CT-81835,OU=Republic,OU=People,DC=galaxy,DC=test
+member: CN=CT-24258,OU=Republic,OU=People,DC=galaxy,DC=test
+member: CN=FN-4692,OU=Republic,OU=People,DC=galaxy,DC=test
+
+dn: CN=SG_Team_Resistance,OU=Teams,OU=Groups,DC=galaxy,DC=test
+changetype: add
+objectClass: top
+objectClass: group
+objectGUID:: BtGS6exnnVioqqHbDBEz9A==
+cn: SG_Team_Resistance
+sAMAccountName: SG_Team_Resistance
+description: LAB SG_Team_Resistance
+mail: team-resistance@galaxy.test
+mailNickname: team-resistance
+proxyAddresses: SMTP:team-resistance@galaxy.test
+groupType: -2147483640
+member: CN=Chewbacca,OU=Resistance,OU=People,DC=galaxy,DC=test
+member: CN=Nien Nunb,OU=Resistance,OU=People,DC=galaxy,DC=test
+member: CN=Finn,OU=Resistance,OU=People,DC=galaxy,DC=test
+member: CN=Poe Dameron,OU=Resistance,OU=People,DC=galaxy,DC=test
+member: CN=FN-56910,OU=Resistance,OU=People,DC=galaxy,DC=test
+member: CN=FN-55089,OU=Resistance,OU=People,DC=galaxy,DC=test
+member: CN=FN-66437,OU=Resistance,OU=People,DC=galaxy,DC=test
+member: CN=FN-26840,OU=Resistance,OU=People,DC=galaxy,DC=test
+member: CN=FN-39449,OU=Resistance,OU=People,DC=galaxy,DC=test
+member: CN=FN-5216,OU=Resistance,OU=People,DC=galaxy,DC=test
+member: CN=FN-41698,OU=Resistance,OU=People,DC=galaxy,DC=test
+member: CN=FN-52403,OU=Resistance,OU=People,DC=galaxy,DC=test
+member: CN=FN-55618,OU=Resistance,OU=People,DC=galaxy,DC=test
+member: CN=FN-76955,OU=Resistance,OU=People,DC=galaxy,DC=test
+member: CN=FN-10123,OU=Resistance,OU=People,DC=galaxy,DC=test
+member: CN=FN-7250,OU=Resistance,OU=People,DC=galaxy,DC=test
+member: CN=FN-69680,OU=Resistance,OU=People,DC=galaxy,DC=test
+member: CN=FN-46210,OU=Resistance,OU=People,DC=galaxy,DC=test
+member: CN=FN-74474,OU=Resistance,OU=People,DC=galaxy,DC=test
+member: CN=FN-21602,OU=Resistance,OU=People,DC=galaxy,DC=test
+member: CN=FN-67580,OU=Resistance,OU=People,DC=galaxy,DC=test
+member: CN=FN-48143,OU=Resistance,OU=People,DC=galaxy,DC=test
+member: CN=FN-59164,OU=Resistance,OU=People,DC=galaxy,DC=test
+member: CN=FN-21186,OU=Resistance,OU=People,DC=galaxy,DC=test
+member: CN=FN-58030,OU=Resistance,OU=People,DC=galaxy,DC=test
+member: CN=FN-75766,OU=Resistance,OU=People,DC=galaxy,DC=test
+member: CN=FN-93441,OU=Resistance,OU=People,DC=galaxy,DC=test
+member: CN=FN-52827,OU=Resistance,OU=People,DC=galaxy,DC=test
+member: CN=FN-67801,OU=Resistance,OU=People,DC=galaxy,DC=test
+member: CN=FN-2641,OU=Resistance,OU=People,DC=galaxy,DC=test
+member: CN=FN-78367,OU=Resistance,OU=People,DC=galaxy,DC=test
+member: CN=FN-76057,OU=Resistance,OU=People,DC=galaxy,DC=test
+
+dn: CN=SG_Team_Separatists,OU=Teams,OU=Groups,DC=galaxy,DC=test
+changetype: add
+objectClass: top
+objectClass: group
+objectGUID:: HwVCDlCGO1GNGcFS9foCCA==
+cn: SG_Team_Separatists
+sAMAccountName: SG_Team_Separatists
+description: LAB SG_Team_Separatists
+mail: team-separatists@galaxy.test
+mailNickname: team-separatists
+proxyAddresses: SMTP:team-separatists@galaxy.test
+groupType: -2147483640
+member: CN=Nute Gunray,OU=Separatists,OU=People,DC=galaxy,DC=test
+member: CN=Kit Fisto,OU=Separatists,OU=People,DC=galaxy,DC=test
+member: CN=Poggle the Lesser,OU=Separatists,OU=People,DC=galaxy,DC=test
+member: CN=Jango Fett,OU=Separatists,OU=People,DC=galaxy,DC=test
+member: CN=Zam Wesell,OU=Separatists,OU=People,DC=galaxy,DC=test
+member: CN=Wat Tambor,OU=Separatists,OU=People,DC=galaxy,DC=test
+member: CN=San Hill,OU=Separatists,OU=People,DC=galaxy,DC=test
+member: CN=Grievous,OU=Separatists,OU=People,DC=galaxy,DC=test
+member: CN=B1-61350,OU=Separatists,OU=People,DC=galaxy,DC=test
+member: CN=B1-13625,OU=Separatists,OU=People,DC=galaxy,DC=test
+member: CN=B1-65649,OU=Separatists,OU=People,DC=galaxy,DC=test
+member: CN=B1-88388,OU=Separatists,OU=People,DC=galaxy,DC=test
+member: CN=B1-47458,OU=Separatists,OU=People,DC=galaxy,DC=test
+member: CN=B1-86816,OU=Separatists,OU=People,DC=galaxy,DC=test
+member: CN=B1-73282,OU=Separatists,OU=People,DC=galaxy,DC=test
+member: CN=B1-86108,OU=Separatists,OU=People,DC=galaxy,DC=test
+member: CN=B1-62097,OU=Separatists,OU=People,DC=galaxy,DC=test
+member: CN=B1-66713,OU=Separatists,OU=People,DC=galaxy,DC=test
+member: CN=CT-98937,OU=Separatists,OU=People,DC=galaxy,DC=test
+member: CN=B1-29665,OU=Separatists,OU=People,DC=galaxy,DC=test
+member: CN=B1-24805,OU=Separatists,OU=People,DC=galaxy,DC=test
+member: CN=B1-88513,OU=Separatists,OU=People,DC=galaxy,DC=test
+member: CN=B1-88181,OU=Separatists,OU=People,DC=galaxy,DC=test
+member: CN=B1-18013,OU=Separatists,OU=People,DC=galaxy,DC=test
+member: CN=B1-81988,OU=Separatists,OU=People,DC=galaxy,DC=test
+member: CN=B1-94305,OU=Separatists,OU=People,DC=galaxy,DC=test
+member: CN=B1-24387,OU=Separatists,OU=People,DC=galaxy,DC=test
+member: CN=B1-38882,OU=Separatists,OU=People,DC=galaxy,DC=test
+member: CN=B1-83986,OU=Separatists,OU=People,DC=galaxy,DC=test
+member: CN=B1-41373,OU=Separatists,OU=People,DC=galaxy,DC=test
+member: CN=B1-69935,OU=Separatists,OU=People,DC=galaxy,DC=test
+member: CN=B1-91599,OU=Separatists,OU=People,DC=galaxy,DC=test
+member: CN=B1-87698,OU=Separatists,OU=People,DC=galaxy,DC=test
+
 dn: CN=DL_T0_Domain-Control_Admin,OU=Groups,OU=Tier 0,OU=Admin,DC=galaxy,DC=test
 changetype: add
 objectClass: top
@@ -1633,7 +1916,7 @@ cn: B1-71746
 sAMAccountName: b1-71746
 userPrincipalName: b1-71746@galaxy.test
 displayName: B1-71746
-info: JML leaver backup; groups: DG_All_Separatists; GG_Role_Separatists_Member
+info: JML leaver backup; groups: DG_All_Separatists; GG_Role_Separatists_Member; SG_Team_Separatists
 department: Separatists
 employeeID: E7917997
 physicalDeliveryOfficeName: Unknown
@@ -2493,7 +2776,7 @@ cn: CT-44646
 sAMAccountName: ct-44646
 userPrincipalName: ct-44646@galaxy.test
 displayName: CT-44646
-info: JML leaver backup; groups: DG_All_Republic; GG_Role_Republic_Member
+info: JML leaver backup; groups: DG_All_Republic; GG_Role_Republic_Member; SG_Team_Republic
 department: Republic
 employeeID: E3341129
 physicalDeliveryOfficeName: Kamino
@@ -2825,7 +3108,7 @@ userPrincipalName: dmaul@galaxy.test
 displayName: Darth Maul
 givenName: Darth
 sn: Maul
-info: JML leaver backup; groups: DG_All_Empire; GG_Role_Empire_Member
+info: JML leaver backup; groups: DG_All_Empire; GG_Role_Empire_Member; SG_Team_Empire
 department: Empire
 employeeID: E9504819
 physicalDeliveryOfficeName: Dathomir
@@ -2927,7 +3210,7 @@ cn:: RG9ybcOp
 sAMAccountName: dorme
 userPrincipalName: dorme@galaxy.test
 displayName:: RG9ybcOp
-info: JML leaver backup; groups: DG_All_Republic; GG_Role_Republic_Member
+info: JML leaver backup; groups: DG_All_Republic; GG_Role_Republic_Member; SG_Team_Republic
 department: Republic
 employeeID: E6091148
 physicalDeliveryOfficeName: Naboo
@@ -3367,7 +3650,7 @@ cn: FN-54188
 sAMAccountName: fn-54188
 userPrincipalName: fn-54188@galaxy.test
 displayName: FN-54188
-info: JML leaver backup; groups: DG_All_Resistance; GG_Role_Resistance_Member
+info: JML leaver backup; groups: DG_All_Resistance; GG_Role_Resistance_Member; SG_Team_Resistance
 department: Resistance
 employeeID: E2699958
 physicalDeliveryOfficeName: Unknown
@@ -4253,7 +4536,7 @@ userPrincipalName: mwindu@galaxy.test
 displayName: Mace Windu
 givenName: Mace
 sn: Windu
-info: JML leaver backup; groups: DG_All_JediOrder; GG_Role_JediOrder_Member
+info: JML leaver backup; groups: DG_All_JediOrder; GG_Role_JediOrder_Member; SG_Team_JediOrder
 department: Jedi Order
 employeeID: E4536559
 physicalDeliveryOfficeName: Haruun Kal
@@ -4377,7 +4660,7 @@ userPrincipalName: okenobi@galaxy.test
 displayName: Obi-Wan Kenobi
 givenName: Obi-Wan
 sn: Kenobi
-info: JML leaver backup; groups: DG_All_JediOrder; GG_Role_JediOrder_Member
+info: JML leaver backup; groups: DG_All_JediOrder; GG_Role_JediOrder_Member; SG_Team_JediOrder
 department: Jedi Order
 employeeID: E6150008
 physicalDeliveryOfficeName: Stewjon
@@ -4455,7 +4738,7 @@ cn: Palpatine
 sAMAccountName: palpatine
 userPrincipalName: palpatine@galaxy.test
 displayName: Palpatine
-info: JML leaver backup; groups: DG_All_Empire; GG_Role_Empire_Member
+info: JML leaver backup; groups: DG_All_Empire; GG_Role_Empire_Member; SG_Team_Empire
 department: Empire
 employeeID: E8251448
 physicalDeliveryOfficeName: Naboo
@@ -4579,7 +4862,7 @@ userPrincipalName: qjinn@galaxy.test
 displayName: Qui-Gon Jinn
 givenName: Qui-Gon
 sn: Jinn
-info: JML leaver backup; groups: DG_All_JediOrder; GG_Role_JediOrder_Member
+info: JML leaver backup; groups: DG_All_JediOrder; GG_Role_JediOrder_Member; SG_Team_JediOrder
 department: Jedi Order
 employeeID: E1840585
 physicalDeliveryOfficeName: Coruscant
@@ -4683,7 +4966,7 @@ userPrincipalName: rolie@galaxy.test
 displayName:: UmljIE9sacOp
 givenName: Ric
 sn:: T2xpw6k=
-info: JML leaver backup; groups: DG_All_Republic; GG_Role_Republic_Member
+info: JML leaver backup; groups: DG_All_Republic; GG_Role_Republic_Member; SG_Team_Republic
 department: Republic
 employeeID: E1862881
 physicalDeliveryOfficeName: Naboo
@@ -4907,7 +5190,7 @@ cn: Tarfful
 sAMAccountName: tarfful
 userPrincipalName: tarfful@galaxy.test
 displayName: Tarfful
-info: JML leaver backup; groups: DG_All_Republic; GG_Role_Republic_Member
+info: JML leaver backup; groups: DG_All_Republic; GG_Role_Republic_Member; SG_Team_Republic
 department: Republic
 employeeID: E6625714
 physicalDeliveryOfficeName: Kashyyyk
@@ -5153,7 +5436,7 @@ cn: TK-31970
 sAMAccountName: tk-31970
 userPrincipalName: tk-31970@galaxy.test
 displayName: TK-31970
-info: JML leaver backup; groups: DG_All_Empire; GG_Role_Empire_Member
+info: JML leaver backup; groups: DG_All_Empire; GG_Role_Empire_Member; SG_Team_Empire
 department: Empire
 employeeID: E4789619
 physicalDeliveryOfficeName: Unknown
@@ -5299,7 +5582,7 @@ cn: TK-4938
 sAMAccountName: tk-4938
 userPrincipalName: tk-4938@galaxy.test
 displayName: TK-4938
-info: JML leaver backup; groups: DG_All_Empire; GG_Role_Empire_Member
+info: JML leaver backup; groups: DG_All_Empire; GG_Role_Empire_Member; SG_Team_Empire
 department: Empire
 employeeID: E1605297
 physicalDeliveryOfficeName: Unknown
@@ -5493,7 +5776,7 @@ cn: TK-63143
 sAMAccountName: tk-63143
 userPrincipalName: tk-63143@galaxy.test
 displayName: TK-63143
-info: JML leaver backup; groups: DG_All_Empire; GG_Role_Empire_Member
+info: JML leaver backup; groups: DG_All_Empire; GG_Role_Empire_Member; SG_Team_Empire
 department: Empire
 employeeID: E8806760
 physicalDeliveryOfficeName: Unknown
@@ -5535,7 +5818,7 @@ cn: TK-63985
 sAMAccountName: tk-63985
 userPrincipalName: tk-63985@galaxy.test
 displayName: TK-63985
-info: JML leaver backup; groups: DG_All_Empire; GG_Role_Empire_Member
+info: JML leaver backup; groups: DG_All_Empire; GG_Role_Empire_Member; SG_Team_Empire
 department: Empire
 employeeID: E7709418
 physicalDeliveryOfficeName: Unknown
@@ -6019,7 +6302,7 @@ cn: Yoda
 sAMAccountName: yoda
 userPrincipalName: yoda@galaxy.test
 displayName: Yoda
-info: JML leaver backup; groups: DG_All_JediOrder; GG_Role_JediOrder_Member
+info: JML leaver backup; groups: DG_All_JediOrder; GG_Role_JediOrder_Member; SG_Team_JediOrder
 department: Jedi Order
 employeeID: E9038291
 physicalDeliveryOfficeName: Unknown

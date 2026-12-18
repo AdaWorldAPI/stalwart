@@ -114,5 +114,6 @@ jobs:
           lab::security_groups_have_no_address
           lab::an_export_with_an_unresolved_member_is_refused
           lab::a_malformed_export_is_refused
+          lab::a_team_address_is_its_departments_list
           LIST
           exit "$missing"
