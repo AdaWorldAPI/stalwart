@@ -1,0 +1,75 @@
+{
+ "schema_version": 1,
+ "generator": "scripts/lab_hydrate.py",
+ "seed": 1977,
+ "troopers": 120,
+ "dns_root": "galaxy.test",
+ "naming_context": "DC=galaxy,DC=test",
+ "domain_guid_placeholder": "1d31848f-151c-5b8f-8595-42181ce1536e",
+ "tenant_placeholder": "2130ade1-a6cb-5e33-a6ca-d24030a6d250",
+ "identities": "UUIDv5 placeholders; a real domain assigns objectGUID, Entra assigns the cloud id",
+ "counts": {
+  "ous": 24,
+  "users": 220,
+  "groups": 41,
+  "synced_users": 201,
+  "synced_groups": 22,
+  "memberships": 447,
+  "jml": {
+   "joiners": 8,
+   "movers": 11,
+   "leavers_shared": 8,
+   "leavers_deprovisioned": 8
+  }
+ },
+ "sync_scope": {
+  "in": [
+   "People/*",
+   "Groups/Roles",
+   "Groups/Distribution"
+  ],
+  "out": [
+   "Admin/*",
+   "Service Accounts",
+   "Groups/Resources (Domain Local)"
+  ]
+ },
+ "iam_model": [
+  "tiered administration (separate admin account per tier)",
+  "AGDLP",
+  "joiner/mover/leaver",
+  "non-human identities as service accounts"
+ ],
+ "sources": [
+  {
+   "name": "akabab/starwars-api",
+   "url": "https://github.com/akabab/starwars-api",
+   "commit": "563a785f503e8444bcb238cf4ff8ff2769b53d6c",
+   "file": "api/all.json",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2018 Yoann Cribier",
+   "vendored": "vendor/starwars-api/",
+   "use": "character names, species, homeworld, affiliations"
+  },
+  {
+   "name": "davidprowe/BadBlood",
+   "url": "https://github.com/davidprowe/BadBlood",
+   "license": "GPL-3.0",
+   "use": "behavioural reference only; no code or data copied"
+  },
+  {
+   "name": "Orange-Cyberdefense/GOAD",
+   "url": "https://github.com/Orange-Cyberdefense/GOAD",
+   "license": "GPL-3.0",
+   "use": "behavioural reference only; no code or data copied"
+  }
+ ],
+ "sha256": {
+  "Invoke-LabHydration.ps1": "3c8d32fabe894af4efa141cfe68b1e93d4ef21c2d40c29d8874d750759d65d77",
+  "graph-groups.json": "c140c9962e60bd9f98ab81297cd449b90c045fd682c8fbe67060f68910e36b57",
+  "graph-members.json": "1443d74cf7147def8efbd1538cf0bfd59f0c48a49ddea4aef8415e9577b030f4",
+  "graph-users.json": "1f0cb419bf8cbb92720a65f1f79e3ae44546957129cd9e42beeff35fba2fe3a5",
+  "jml.json": "c6cde841759da40c4b63740acec04b9f3b74a1096ed7dee25084e453217a05cf",
+  "lab.ldif": "bfd8ac41f741e15cd9a761d48cbb0a419e35b935f45d7f9138063941b77ca9bc"
+ }
+}

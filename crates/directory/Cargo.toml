@@ -34,6 +34,9 @@ jsonwebtoken = { version = "11.0.0", features = ["aws_lc_rs"] }
 lance-graph-dir-sim = { path = "../../../lance-graph/crates/lance-graph-dir-sim", optional = true }
 ogar-dir-core = { path = "../../../OGAR/crates/ogar-dir-core", optional = true }
 ogar-dir-sim = { path = "../../../OGAR/crates/ogar-dir-sim", optional = true }
+# Reads an Active Directory export (LDIF) into a dir-sim version
+# (`DirSimDirectory::from_ldif`).
+ogar-ad = { path = "../../../OGAR/crates/ogar-ad", optional = true }
 
 [dev-dependencies]
 tokio = { version = "1.53", features = ["full"] }
@@ -44,7 +47,7 @@ enterprise = []
 mysql = []
 postgres = []
 sqlite = []
-dir-sim = ["dep:lance-graph-dir-sim", "dep:ogar-dir-core", "dep:ogar-dir-sim"]
+dir-sim = ["dep:lance-graph-dir-sim", "dep:ogar-dir-core", "dep:ogar-dir-sim", "dep:ogar-ad"]
 
 [lints]
 workspace = true
